@@ -1,0 +1,25 @@
+course,item,label,mean,n,n_item
+POLI101,q1,Presentation & conduct of tutorials,4.3,19,19
+POLI101,q2,Ability to stimulate interest,3.9,19,19
+POLI101,q3,Concern & respect for students,4.9,19,18
+POLI101,q4,Availability & helpfulness,4.6,19,18
+POLI101,q5,Amount learned,3.9,19,19
+POLI101,q6,Overall effectiveness,4.3,19,19
+POLI201,q1,Presentation & conduct of tutorials,4.8,13,13
+POLI201,q2,Ability to stimulate interest,4.6,13,13
+POLI201,q3,Concern & respect for students,4.8,13,13
+POLI201,q4,Availability & helpfulness,4.8,13,13
+POLI201,q5,Amount learned,4.7,13,13
+POLI201,q6,Overall effectiveness,4.7,13,13
+POLI217,q1,Presentation & conduct of tutorials,4.4,27,27
+POLI217,q2,Ability to stimulate interest,4.2,27,26
+POLI217,q3,Concern & respect for students,4.9,27,27
+POLI217,q4,Availability & helpfulness,4.4,27,27
+POLI217,q5,Amount learned,4.2,27,27
+POLI217,q6,Overall effectiveness,4.3,27,27
+POLI240,q1,Presentation & conduct of tutorials,4.5,22,22
+POLI240,q2,Ability to stimulate interest,4.3,22,22
+POLI240,q3,Concern & respect for students,5.0,22,22
+POLI240,q4,Availability & helpfulness,4.8,22,22
+POLI240,q5,Amount learned,4.5,22,22
+POLI240,q6,Overall effectiveness,4.5,22,21
