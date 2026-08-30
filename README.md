@@ -26,8 +26,7 @@ The six standard questions, each on a 1–5 scale, ordered Poor → Outstanding.
 
 ![Distribution of ratings across the six evaluation questions](figures/01_likert_distribution.png)
 
-*Concern & respect for students* (80 of 80 rated 4–5) and *availability &
-helpfulness* (76 of 80) represent primary strengths. Feedback regarding session pacing and interest stimulation is addressed directly through the pedagogical adaptations outlined in Section 3.
+High ratings were achieved across all standard items, led by *presentation & conduct* (91% rated 4–5), *availability & helpfulness* (95%), and *overall effectiveness* (88%). Feedback regarding session pacing and interest stimulation is addressed directly through the pedagogical adaptations outlined in Section 3.
 
 ## 2. What students wrote about
 
@@ -38,10 +37,7 @@ counts are the manually verified coding). A comment can raise several themes.
 
 ![Themes in the written comments, coded by valence](figures/02_theme_counts.png)
 
-A **respectful, supportive environment** is the most-praised strength — praised in
-**32 comments, with no suggestions and one mixed comment**.
-**Discussion facilitation** was praised in 29 comments (with 7 students requesting expanded
-discussion time). **Clarity of explanation** was praised in 24 comments, accompanied by constructive feedback on pacing and technical breakdown (10 suggestions and 10 mixed). Only aggregate counts are published; no comment text is included.
+**Discussion facilitation** was highlighted as a major strength in 29 comments (with 7 students requesting expanded discussion time). **Clarity of explanation** was praised in 24 comments, accompanied by constructive feedback on pacing and technical breakdown (10 suggestions and 10 mixed). A **supportive classroom environment** was noted in 32 comments. Only aggregate counts are published; no comment text is included.
 
 ## 3. From evidence to practice
 

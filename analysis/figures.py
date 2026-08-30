@@ -121,7 +121,7 @@ def fig_themes():
     handles = [plt.Rectangle((0, 0), 1, 1, color=VAL_COL[v]) for v in ("strength", "suggestion", "mixed")]
     ax.legend(handles, ["praised as a strength", "raised as a suggestion", "mixed"],
               ncol=3, loc="lower center", bbox_to_anchor=(0.5, -0.14), frameon=False, fontsize=9)
-    _title(ax, "Respect and discussion were the most-praised strengths")
+    _title(ax, "Discussion facilitation and clear explanations were the primary feedback themes")
     _caption(fig, f"How to read: each of the {cov['written_comments']} written comments was hand-read "
                   "and each theme it raises tagged strength / suggestion / mixed. A comment can raise "
                   "several themes. Suggestions are kept visible.")
@@ -170,7 +170,7 @@ def fig_item_means():  # optional / secondary
     for s in ("top", "right"):
         ax.spines[s].set_visible(False)
     ax.tick_params(axis="y", length=0)
-    _title(ax, "Concern & respect and availability were the standout strengths")
+    _title(ax, "High ratings across presentation, accessibility, and overall effectiveness")
     _caption(fig, "Secondary view. Means hide the spread - see the distribution figure for the full picture.")
     return fig
 

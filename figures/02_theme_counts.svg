@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="738.394969pt" height="350.594156pt" viewBox="0 0 738.394969 350.594156" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="792.901562pt" height="350.594156pt" viewBox="0 0 792.901562 350.594156" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-08-29T16:13:17.861876</dc:date>
+    <dc:date>2026-08-29T17:48:34.655074</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +22,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 350.594156 
-L 738.394969 350.594156 
-L 738.394969 0 
+L 792.901562 350.594156 
+L 792.901562 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
@@ -43,7 +43,7 @@ L 223.06181 273.269813
 L 223.06181 246.961727 
 L 144.796875 246.961727 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 223.06181 273.269813 
@@ -51,7 +51,7 @@ L 257.846226 273.269813
 L 257.846226 246.961727 
 L 223.06181 246.961727 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 144.796875 232.16343 
@@ -59,7 +59,7 @@ L 283.934537 232.16343
 L 283.934537 205.855344 
 L 144.796875 205.855344 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_6">
     <path d="M 283.934537 232.16343 
@@ -67,7 +67,7 @@ L 301.326745 232.16343
 L 301.326745 205.855344 
 L 283.934537 205.855344 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_7">
     <path d="M 301.326745 232.16343 
@@ -75,7 +75,7 @@ L 327.415057 232.16343
 L 327.415057 205.855344 
 L 301.326745 205.855344 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #9a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #9a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_8">
     <path d="M 144.796875 191.057047 
@@ -83,7 +83,7 @@ L 353.503369 191.057047
 L 353.503369 164.748961 
 L 144.796875 164.748961 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_9">
     <path d="M 353.503369 191.057047 
@@ -91,7 +91,7 @@ L 440.464407 191.057047
 L 440.464407 164.748961 
 L 353.503369 164.748961 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_10">
     <path d="M 440.464407 191.057047 
@@ -99,7 +99,7 @@ L 527.425446 191.057047
 L 527.425446 164.748961 
 L 440.464407 164.748961 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #9a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #9a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_11">
     <path d="M 144.796875 149.950664 
@@ -107,7 +107,7 @@ L 353.503369 149.950664
 L 353.503369 123.642578 
 L 144.796875 123.642578 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_12">
     <path d="M 353.503369 149.950664 
@@ -115,7 +115,7 @@ L 370.895576 149.950664
 L 370.895576 123.642578 
 L 353.503369 123.642578 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_13">
     <path d="M 144.796875 108.844281 
@@ -123,7 +123,7 @@ L 396.983888 108.844281
 L 396.983888 82.536195 
 L 144.796875 82.536195 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_14">
     <path d="M 396.983888 108.844281 
@@ -131,7 +131,7 @@ L 457.856615 108.844281
 L 457.856615 82.536195 
 L 396.983888 82.536195 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #d8a657; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_15">
     <path d="M 457.856615 108.844281 
@@ -139,7 +139,7 @@ L 466.552719 108.844281
 L 466.552719 82.536195 
 L 457.856615 82.536195 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #9a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #9a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_16">
     <path d="M 144.796875 67.737898 
@@ -147,7 +147,7 @@ L 423.0722 67.737898
 L 423.0722 41.429813 
 L 144.796875 41.429813 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #018571; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="patch_17">
     <path d="M 423.0722 67.737898 
@@ -155,7 +155,7 @@ L 431.768304 67.737898
 L 431.768304 41.429813 
 L 423.0722 41.429813 
 z
-" clip-path="url(#pa1a4c903a9)" style="fill: #9a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
+" clip-path="url(#p79643cbd52)" style="fill: #9a9a9a; stroke: #ffffff; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_1"/>
    <g id="matplotlib.axis_2">
@@ -253,7 +253,7 @@ L 144.796875 29.837813
     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="436.116356" y="57.067293" transform="rotate(-0 436.116356 57.067293)">32 praised · 40%</text>
    </g>
    <g id="text_24">
-    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="144.796875" y="17.837812" transform="rotate(-0 144.796875 17.837812)">Respect and discussion were the most-praised strengths</text>
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #222222" x="144.796875" y="17.837812" transform="rotate(-0 144.796875 17.837812)">Discussion facilitation and clear explanations were the primary feedback themes</text>
    </g>
    <g id="legend_1">
     <g id="patch_19">
@@ -292,12 +292,12 @@ z
    </g>
   </g>
   <g id="text_28">
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(65.308875 331.444406)">How to read: each of the 79 written comments was hand-read and each theme it raises tagged strength / suggestion / mixed. A comment can raise</text>
-   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(65.308875 341.522437)">several themes. Suggestions are kept visible.</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(65.308875 331.444406)">How to read: each of the 79 written comments was hand-read and each theme it raises tagged strength / suggestion / mixed. A comment can raise several</text>
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(65.308875 341.522437)">themes. Suggestions are kept visible.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="pa1a4c903a9">
+  <clipPath id="p79643cbd52">
    <rect x="144.796875" y="29.837812" width="535.68" height="255.024"/>
   </clipPath>
  </defs>
