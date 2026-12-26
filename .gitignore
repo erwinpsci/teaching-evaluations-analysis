@@ -1,17 +1,12 @@
-# --- Privacy guard: never commit student-level data (BC FIPPA / UVic GV0235) ---
+# Never commit student-level data
 private/
-*.pdf
 data/aggregates_demo/
-# real row-level files, wherever they land
+*.pdf
 **/ratings.csv
+**/ratings_all_forms.csv
 **/comments.csv
-# but DO keep the synthetic demonstration data:
-!data/mock_ratings.csv
-!data/mock_comments.csv
 
-# --- Python / tooling noise ---
 __pycache__/
 *.pyc
-.ipynb_checkpoints/
 .DS_Store
 .venv/

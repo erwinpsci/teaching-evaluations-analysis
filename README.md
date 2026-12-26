@@ -1,112 +1,48 @@
-# Teaching-evaluation evidence — Hao Xi
+# Student evaluations of my tutorials
 
-Teaching-evaluation evidence from **81 respondents** across **4 courses, 10
-tutorial sections, and 4 academic terms** at the University of Victoria
-(2021–2023), where I served as a **teaching assistant**: I led undergraduate
-seminar sections of roughly 15–30 students — about 45 minutes of instructional
-presentation followed by facilitated discussion — designed and graded
-assignments, and held consultations outside class. I was not the instructor of
-record.
+**Students rated my teaching 4.4 out of 5 on average across six questions.**
 
-This repository turns those handwritten forms into a short, honest, reproducible
-read of how students experienced that teaching. It is also a small demonstration
-of clear data presentation — every chart is built to be understood in seconds
-(see [How this is presented](#how-this-is-presented)). All code is included; only
-**de-identified aggregate data** is published (see [Privacy](#privacy-and-data)).
+These are the results of all 92 evaluation forms from ten tutorial sections I led as a teaching assistant at the University of Victoria between 2021 and 2023.
 
-> Across all six questions and 482 completed ratings, **about 90% were "Very
-> good" or "Outstanding,"** and the average across all six questions was **4.5 / 5**
-> (the overall-effectiveness item itself was 4.4).
-> The mean is shown here as context — the distributions below carry the argument.
+![Share of students who gave a rating of 4 or 5 on each question](figures/student_ratings.png)
 
-## 1. How students rated the teaching
+## Results
 
-The six standard questions, each on a 1–5 scale, ordered Poor → Outstanding. The
-4–5 share and the valid *n* are shown at right; lower ratings stay visible.
+| Question | Rated 4 or 5 | Share | Mean |
+|---|---:|---:|---:|
+| Concern and respect | 91 of 91 | 100% | 4.88 |
+| Availability and helpfulness | 85 of 91 | 93% | 4.57 |
+| Presentation and conduct | 79 of 92 | 86% | 4.36 |
+| Ability to stimulate interest | 71 of 91 | 78% | 4.08 |
+| Amount learned | 71 of 92 | 77% | 4.11 |
+| **Overall effectiveness** | **75 of 91** | **82%** | **4.28** |
 
-![Distribution of ratings across the six evaluation questions](figures/01_likert_distribution.png)
+The full distribution for each question is in [data/ratings_summary.csv](data/ratings_summary.csv).
 
-High ratings were achieved across all standard items, led by *presentation & conduct* (91% rated 4–5), *availability & helpfulness* (95%), and *overall effectiveness* (88%). Feedback regarding session pacing and interest stimulation is addressed directly through the pedagogical adaptations outlined in Section 3.
+## Sections covered
 
-## 2. What students wrote about
+| Course | Term | Sections | Forms |
+|---|---|---|---:|
+| POLI 217 Global Development | Fall 2021 | T01, T05 | 27 |
+| POLI 240 Introduction to International Politics | Spring 2022 | T02, T06 | 14 |
+| POLI 101 Canadian Politics | Fall 2022 | T09, T10 | 22 |
+| POLI 240 Introduction to International Politics | Fall 2022 | T01, T06 | 14 |
+| POLI 201 Canadian Institutions of Government | Spring 2023 | T05, T06 | 15 |
 
-Each of the 79 written comments was **hand-read**, and for every theme it raises,
-tagged **strength**, **suggestion**, or **mixed** (a keyword dictionary in
-[`themes.py`](analysis/themes.py) is the reproducible first pass; the published
-counts are the manually verified coding). A comment can raise several themes.
+## Method
 
-![Themes in the written comments, coded by valence](figures/02_theme_counts.png)
+- The forms are handwritten and anonymous. Students rated six items from 1 (poor) to 5 (outstanding).
+- Every completed form in the scans is included. Blank answers are excluded question by question.
+- One student marked overall effectiveness between 4 and 5. It counts as a rating of 4 or 5 and enters the mean as 4.5.
+- An earlier version of this repository covered 81 forms. This version adds the 11 forms it left out.
 
-**Discussion facilitation** was highlighted as a major strength in 29 comments (with 7 students requesting expanded discussion time). **Clarity of explanation** was praised in 24 comments, accompanied by constructive feedback on pacing and technical breakdown (10 suggestions and 10 mixed). A **supportive classroom environment** was noted in 32 comments. Only aggregate counts are published; no comment text is included.
+## Privacy
 
-## 3. From evidence to practice
+Only totals are published. Scans, individual ratings and written comments stay private.
 
-The rating and comment patterns, and the responsive teaching practices developed in response to feedback. Full table:
-[`data/aggregates/evidence_to_practice.md`](data/aggregates/evidence_to_practice.md).
-
-| Student-feedback pattern | Supporting evidence | Teaching practice |
-|---|---|---|
-| A respectful, supportive room | 80 of 80 rated concern & respect 4–5 (mean 4.9); 32 comments praised it | Discussion norms; invite multiple viewpoints; make space for reluctant speakers |
-| Accessible and responsive | 76 of 80 rated availability 4–5 (mean 4.6); 24 comments praised help/availability | Clear consultation channels and prompt replies; walk through assignment expectations |
-| Discussion-centred | 29 comments praised discussion facilitation (7 requested expanded discussion time) | Facilitate small- and large-group discussion; validate contributions |
-| Prepared and organized | 16 comments praised preparation/slides | A slide deck and session plan for every tutorial |
-| **Pedagogical Refinement: Pacing & Clarity** | Clarity and interest stimulation drew constructive input (24 praised, 10 suggestions, 10 mixed); 7 requested more discussion | Incorporate problem-based questions and structured debate; reserve more time for peer discussion; write key concepts on the board |
-
-## 4. Consistency across courses (secondary)
-
-Ratings hold up across four different courses. Courses are **not ranked** — some
-sections have as few as 2–5 responses, too small to compare.
-
-![Course averages on each question](figures/03_course_consistency.png)
-
-## How this is presented
-
-The repository doubles as a small model of readable data work:
-
-- **Takeaway titles** state the finding, not the variable name.
-- **Values sit on the marks**; everything is to one decimal place.
-- The **same 1–5 direction** runs through every chart; a **colourblind-safe**
-  palette with text labels.
-- Every figure carries a **"How to read this"** line.
-- It says **"respondents,"** never "all students," and **reports missing values**
-  (482 of 486 rating cells completed) rather than hiding them.
-- **Distributions and documented practice** are preferred over a single average.
-
-## Privacy and data
-
-Only de-identified aggregate tables and synthetic demonstration data are published—no raw forms, verbatim comments, or respondent-level rows are included, in compliance with British Columbia privacy guidelines (FIPPA). Full details and the data dictionary are available in [DATA.md](DATA.md). Original evaluation records are available upon request for verification purposes.
-
-## Reproduce it
+## Rebuild the chart
 
 ```sh
 pip install -r requirements.txt
-python analysis/make_mock_data.py            # synthetic demo data
-python analysis/pipeline.py --input mock     # runs the full pipeline publicly
-python analysis/figures.py                   # renders figures from the aggregates
-python analysis/verify.py                    # checks the anchors below
+python summarize.py
 ```
-
-```
-analysis/pipeline.py   clean → aggregate → theme-code   (--input mock | private)
-analysis/themes.py     the keyword theme dictionary (topics only)
-analysis/figures.py    renders the figures from data/aggregates/
-analysis/verify.py     reproduces the aggregates and checks the anchors
-data/aggregates/       the published, de-identified evidence
-```
-
-### Verification anchors
-
-These are checks on a fresh run, not constants the code reads. `analysis/verify.py`
-asserts all of them (and, where the private data is present, that the aggregates
-reproduce byte-for-byte and the valence counts match the per-comment coding).
-
-| Output | Expected value |
-|---|---|
-| `coverage.json` | 81 respondents · 79 comments · 482/486 cells · overall mean 4.48 · 90.2% rated 4–5 |
-| `likert_distribution.csv` means (q1–q6) | 4.4 · 4.2 · 4.9 · 4.6 · 4.3 · 4.4 |
-| `likert_distribution.csv` % rated 4–5 (q1–q6) | 91.4 · 83.8 · 100.0 · 95.0 · 84.0 · 87.5 |
-| `theme_valence_counts.csv` (strength/suggestion/mixed) | Respect 32/0/1 · Discussion 29/7/1 · Clear 24/10/10 · Helpful 24/2/0 · Prep 16/2/3 · Feedback 9/4/0 |
-
-The two theme tables differ by design: `theme_valence_counts.csv` is the manual
-reading used in the figures; `theme_topics_keyword.csv` is the reproducible keyword
-first pass, topics only. See [DATA.md](DATA.md).
